@@ -14,8 +14,6 @@ import { AVAILABILITY, availabilityMeta, availabilityOf, stockForAvailability } 
 
 const CATEGORY_TABS = [{ key: "all", label: "All" }, ...Object.entries(CATEGORY_LABELS).map(([key, label]) => ({ key, label }))];
 
-// Barista: the menu, but instead of ordering, tap a status to say whether a product is Available, Low stock or Out of stock.
-// Customers see the change straight away ("Few left" / "Sold out" on the menu).
 export default function BaristaMenu() {
   const { online } = useNetwork();
   const { toast } = useToast();
